@@ -25,7 +25,6 @@ requirements:
   run:
     - bioimageio.spec ==0.5.15.0
     - dask
-    - dask-array
     - imagecodecs
     - imageio >=2.10
     - loguru
